@@ -98,7 +98,7 @@ const BS_CASES = [
   "link": "bait-and-switch-part-3.html#case11",
   "tag": "schools",
   "year": 2025,
-  "grade": "D"
+  "grade": "F"
  },
  {
   "n": 12,
